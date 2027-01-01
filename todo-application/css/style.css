@@ -24,7 +24,7 @@ body {
 }
 button, input, select { font: inherit; }
 .site-header { background: var(--paper);
-   border-bottom: 1px solid var(--line); }
+   border-bottom: 1px solid  var(--line); }
 .header-inner {
   width: min(1080px, calc(100% - 40px));
   min-height: 72px;
@@ -155,4 +155,20 @@ h2 { margin-bottom: 0; font-size: 21px; }
   .task-actions { grid-column: 3; grid-row: 2; }
   .task-copy span { max-width: 210px; }
   .site-footer { flex-direction: column; gap: 4px; }
+}
+
+
+
+
+
+
+
+@media (max-width: 400px) {
+  .task-copy span {
+    font-size: 9px;
+  }
+
+  .task-actions button {
+    padding: 4px;
+  }
 }
