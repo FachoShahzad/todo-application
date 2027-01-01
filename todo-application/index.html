@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple daily task planner to keep everyday work organised.">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="My Daily Tasks home">
+        <span class="brand-mark">✓</span>
+        <span>daylist<span class="brand-dot">.</span></span>
+      </a>
+      <p class="header-note">A little progress, every day.</p>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="welcome" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">PERSONAL PLANNER</p>
+        <h1 id="page-title">My Daily Tasks</h1>
+        <p class="intro">Keep the important things in sight and take them one step at a time.</p>
+      </div>
+      <div class="date-card">
+        <span class="date-label">TODAY</span>
+        <strong>Daily plan</strong>
+        <span class="date-subtitle">Make today count.</span>
+      </div>
+    </section>
+
+    <section class="task-panel" aria-labelledby="add-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">GET THINGS MOVING</p>
+          <h2 id="add-heading">Add a task</h2>
+        </div>
+        <span class="small-note">Plan it. Do it. Done.</span>
+      </div>
+
+      <form class="task-form">
+        <div class="field task-title-field">
+          <label for="task-title">Task title</label>
+          <input id="task-title" type="text" placeholder="What needs to get done?" required>
+        </div>
+        <div class="field">
+          <label for="due-date">Due date</label>
+          <input id="due-date" type="date">
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button class="add-button" type="button">+ Add Task</button>
+      </form>
+      <p class="form-hint">This is the first, static version. The form is for layout practice; it does not add tasks yet.</p>
+    </section>
+
+    <section class="tasks-section" aria-labelledby="tasks-heading">
+      <div class="tasks-topline">
+        <div>
+          <p class="eyebrow">YOUR CHECKLIST</p>
+          <h2 id="tasks-heading">Today's focus</h2>
+        </div>
+        <span class="task-count">05 tasks</span>
+      </div>
+
+      <nav class="filters" aria-label="Task filters">
+        <button class="filter-button active" type="button">All <span>5</span></button>
+        <button class="filter-button" type="button">Active <span>3</span></button>
+        <button class="filter-button" type="button">Completed <span>2</span></button>
+      </nav>
+
+      <ul class="task-list">
+        <li class="task-item">
+          <input type="checkbox" id="task-1" aria-label="Mark Review lecture notes as completed">
+          <label class="task-copy" for="task-1"><strong>Review lecture notes</strong><span>Go through today's class material</span></label>
+          <span class="priority high">High</span><time datetime="2027-01-02">Jan 02</time>
+          <div class="task-actions"><button type="button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task-2" aria-label="Mark Practise JavaScript as completed">
+          <label class="task-copy" for="task-2"><strong>Practise JavaScript</strong><span>Work on functions and arrays</span></label>
+          <span class="priority medium">Medium</span><time datetime="2027-01-03">Jan 03</time>
+          <div class="task-actions"><button type="button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" id="task-3" checked aria-label="Review project requirements completed">
+          <label class="task-copy" for="task-3"><strong>Review project requirements</strong><span>List the main things to finish</span></label>
+          <span class="priority low">Low</span><time datetime="2027-01-01">Jan 01</time>
+          <div class="task-actions"><button type="button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task-4" aria-label="Mark Organise study desk as completed">
+          <label class="task-copy" for="task-4"><strong>Organise study desk</strong><span>Clear the workspace before studying</span></label>
+          <span class="priority low">Low</span><time datetime="2027-01-04">Jan 04</time>
+          <div class="task-actions"><button type="button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" id="task-5" checked aria-label="Check university announcements completed">
+          <label class="task-copy" for="task-5"><strong>Check university announcements</strong><span>Look for updates on the student portal</span></label>
+          <span class="priority medium">Medium</span><time datetime="2027-01-01">Jan 01</time>
+          <div class="task-actions"><button type="button">Edit</button><button type="button" class="delete-button">Delete</button></div>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="site-footer">
+      <p>Small steps add up. Keep going.</p>
+      <span>My Daily Tasks · 2027</span>
+    </footer>
+  </main>
+</body>
+</html>
